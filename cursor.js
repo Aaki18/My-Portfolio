@@ -9,7 +9,7 @@ class SmartCursor {
     this.el = null;
     this.mouse = { x: -100, y: -100 };
     this.pos = { x: -100, y: -100 };
-    this.speed = 0.38; // Increased interpolation speed to eliminate latency and feel snappy
+    this.speed = 0.38; // Restored interpolation speed to its original value for snappier tracking.
     this.active = false;
     this.hoveringInteractive = false;
   }
@@ -24,6 +24,7 @@ class SmartCursor {
     document.body.appendChild(this.el);
 
     // Add styles dynamically if not in css
+    // NOTE: We removed transform from transition properties because it is animated via requestAnimationFrame.
     Object.assign(this.el.style, {
       position: "fixed",
       left: "0",
@@ -36,7 +37,7 @@ class SmartCursor {
       zIndex: "9999",
       mixBlendMode: "difference",
       transform: "translate(-50%, -50%) translateZ(0)",
-      transition: "transform 100ms cubic-bezier(0.22, 1, 0.36, 1), width 240ms cubic-bezier(0.16, 1, 0.3, 1), height 240ms cubic-bezier(0.16, 1, 0.3, 1), background-color 240ms cubic-bezier(0.16, 1, 0.3, 1), border-radius 240ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease-out",
+      transition: "width 240ms cubic-bezier(0.16, 1, 0.3, 1), height 240ms cubic-bezier(0.16, 1, 0.3, 1), background-color 240ms cubic-bezier(0.16, 1, 0.3, 1), border-radius 240ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease-out",
       opacity: "0",
       willChange: "transform, width, height"
     });
@@ -48,17 +49,24 @@ class SmartCursor {
 
     // Bind interactive elements
     this.bindInteractiveElements();
+
+    // Start requestAnimationFrame loop
+    this.tick = this.tick.bind(this);
+    requestAnimationFrame(this.tick);
   }
 
   onMouseMove(e) {
     this.mouse.x = e.clientX;
     this.mouse.y = e.clientY;
     
-    if (this.el) {
-      this.el.style.transform = `translate3d(${this.mouse.x}px, ${this.mouse.y}px, 0) translate(-50%, -50%)`;
+    // Set position instantly on the first move to avoid sliding from (-100, -100)
+    if (!this.active) {
+      this.pos.x = this.mouse.x;
+      this.pos.y = this.mouse.y;
+      this.active = true;
     }
     
-    if (this.el.style.opacity === "0") {
+    if (this.el && this.el.style.opacity === "0") {
       this.el.style.opacity = "1";
     }
   }
@@ -69,6 +77,7 @@ class SmartCursor {
 
   hide() {
     if (this.el) this.el.style.opacity = "0";
+    this.active = false; // Reset active state so it snaps on re-entry
   }
 
   bindInteractiveElements() {
@@ -115,7 +124,14 @@ class SmartCursor {
   }
 
   tick() {
-    // Positioning is updated instantly in onMouseMove to eliminate latency.
+    if (this.active && this.el) {
+      // Lerp (linear interpolation) formula for smooth trailing effect
+      this.pos.x += (this.mouse.x - this.pos.x) * this.speed;
+      this.pos.y += (this.mouse.y - this.pos.y) * this.speed;
+      
+      this.el.style.transform = `translate3d(${this.pos.x}px, ${this.pos.y}px, 0) translate(-50%, -50%)`;
+    }
+    requestAnimationFrame(this.tick);
   }
 }
 
