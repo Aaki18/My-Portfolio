@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aakash lingam · AI systems developer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="aakash lingam m is an AI systems developer working toward cloud computing, specializing in scalable enterprise workflows, pipelines, and research.">
+  <meta name="keywords" content="aakash lingam, AI developer, cloud engineer, machine learning, systems developer, portfolio, Saranathan, Saranathan College of Engineering">
+  <meta name="author" content="aakash lingam">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- JS Scripts -->
+  <script src="sound.js" defer></script>
+  <script src="cursor.js" defer></script>
+  <script src="syntholine.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Corner Widgets -->
+  <div class="top-widget-bar">
+    <div class="nav-clock" id="nav-clock">00:00:00 (gmt+5:30 / tny, in)</div>
+    <div class="nav-status"><span class="status-dot"></span>active (open to work)</div>
+  </div>
+
+  <!-- Navigation Scrim (Blur Overlay) -->
+  <div class="nav-scrim" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-bar">
+      <nav class="nav-links">
+        <a href="#about" class="nav-link" data-cursor="interactive">about</a>
+        <a href="#works" class="nav-link" data-cursor="interactive">works</a>
+        <a href="#academics" class="nav-link" data-cursor="interactive">recognition</a>
+        <a href="#skills" class="nav-link" data-cursor="interactive">skills</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="toggle light mode" data-cursor="interactive">
+          <!-- Sun Icon -->
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon -->
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn-chat" data-cursor="interactive">let's chat</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / About Section -->
+  <section id="about" class="hero">
+    <div class="container hero-layout-wrapper">
+      
+      <!-- Content Grid: Image Left, Text Right -->
+      <div class="hero-content-grid">
+        
+        <!-- Left Column: Portrait Card -->
+        <div class="profile-card" data-cursor="interactive" id="profile-card">
+          <div class="profile-img-container">
+            <img src="images/cursor%20off.png" alt="aakash portrait default" class="profile-img portrait-off">
+            <img src="images/cursor%20on.png" alt="aakash portrait hover" class="profile-img portrait-on">
+          </div>
+        </div>
+
+        <!-- Right Column: Text Column containing identity, paragraph, and CTA -->
+        <div class="hero-text-column">
+          <!-- Heading -->
+          <h1 class="hero-name preserve-case">
+            <span class="relative inline-block whitespace-nowrap" id="scramble-name" data-scramble-to="aakash lingam">aakashlingamai.exe</span>
+          </h1>
+          
+          <!-- Subtitle Tagline / Role -->
+          <h2 class="section-sub preserve-case">
+            AI Systems Developer → Cloud Computing
+          </h2>
+          
+          <!-- Icon actions row -->
+          <div class="hero-actions-row">
+            <!-- Download Button -->
+            <a href="Aakash_Lingam_Resume.pdf" download="aakash-resume.pdf" aria-label="download resume" class="group-btn" data-cursor="interactive">
+              <span class="btn-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">download my resume</span>
+              </span>
+            </a>
+            
+            <!-- Share Button -->
+            <button type="button" aria-label="share portfolio" class="group-btn" id="share-portfolio" data-cursor="interactive">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">share my portfolio</span>
+              </span>
+            </button>
+            
+            <!-- Copy Button -->
+            <button type="button" aria-label="copy about aakash" class="group-btn" id="copy-about" data-cursor="interactive">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">copy about aakash</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- One single body paragraph (conversational) -->
+          <p class="about-p para-1">
+            I'm an <strong class="preserve-case">AI & Data Science</strong> undergraduate at <a href="https://saranathan.ac.in/" target="_blank" rel="noreferrer" class="preserve-case">Saranathan College of Engineering</a>. Across five <strong class="preserve-case">AI</strong> projects in five different domains, I kept hitting the same wall — the model was never the hard part, getting it to run reliably at scale was. That's why I'm moving deliberately into cloud computing: currently a ServiceNow AI Intern at <a href="https://divihn.com/" target="_blank" rel="noreferrer" class="preserve-case">DivIHN Integration Inc.</a>, learning <strong class="preserve-case">AWS</strong>, <strong class="preserve-case">GCP</strong>, and <strong class="preserve-case">Docker</strong> on my own initiative, with a master's abroad in cloud computing next — not a pivot away from <strong class="preserve-case">AI</strong>, but the next step once you've built enough of it to know exactly which part breaks.
+          </p>
+
+          <!-- Separate Closing line / CTA -->
+          <p class="about-p closing-line">
+            I'm open to research collaborations, graduate opportunities, and conversations on <strong class="preserve-case">AI</strong> systems, cloud computing, and applied <strong class="preserve-case">ML</strong> — reach out via <a href="mailto:aakashlingam2006@gmail.com" class="preserve-case highlight-link">email</a>.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    </div>
+  </section>
+
+  <!-- Interactive Pluckable Syntholine Wave -->
+  <section class="syntholine-section" aria-label="syntholine interactive wave string">
+    <canvas id="syntholine"></canvas>
+  </section>
+
+  <!-- Portfolio Works (Projects) Section -->
+  <section id="works">
+    <div class="container">
+      <div class="section-title-area">
+        <span class="section-tag">selected works</span>
+        <h2 class="section-heading">systems built</h2>
+        <p class="section-sub">a gallery of major research and engineering projects re-oriented toward scale.</p>
+      </div>
+
+      <div class="works-grid">
+        
+        <!-- Work 1: AIDoc 360 -->
+        <article class="work-item">
+          <div class="work-thumbnail" data-cursor="interactive">
+            <div class="work-thumbnail-container">
+              <img src="images/AIDOC360.webp" alt="AIDoc 360 dynamic dashboard color" class="profile-img">
+              <img src="images/AIDOC360.webp" alt="AIDoc 360 dynamic dashboard grayscale" class="profile-img grayscale-layer">
+            </div>
+          </div>
+          <div class="work-details">
+            <span class="work-meta">2026 · multi-module platform / database integration</span>
+            <h3 class="work-name preserve-case">AIDoc 360</h3>
+            <p class="work-description">a multi-module hospital management platform — scheduling, billing, disease prediction, and inventory tied together as one integrated system rather than isolated tools, built with resource optimization at its core.</p>
+            <a href="https://github.com/Aaki18/AI-DOC-360" target="_blank" rel="noreferrer" class="group-btn" data-cursor="interactive" style="margin-top: 0.5rem; align-self: flex-start;">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">view on github</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Work 2: Advasell -->
+        <article class="work-item reverse">
+          <div class="work-thumbnail" data-cursor="interactive">
+            <div class="work-thumbnail-container">
+              <img src="images/Dynamic pricing.jpg" alt="Advasell platform dashboard color" class="profile-img">
+              <img src="images/Dynamic pricing.jpg" alt="Advasell platform dashboard grayscale" class="profile-img grayscale-layer">
+            </div>
+          </div>
+          <div class="work-details">
+            <span class="work-meta">2026 · regression models / real-time data</span>
+            <h3 class="work-name preserve-case">Advasell</h3>
+            <p class="work-description">an AI-powered e-commerce platform with real-time dynamic pricing, using regression models over demand and market data — presented at ICA6NT 2026.</p>
+            <a href="https://github.com/Aaki18/Advasell" target="_blank" rel="noreferrer" class="group-btn" data-cursor="interactive" style="margin-top: 0.5rem; align-self: flex-start;">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">view on github</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Work 3: Aegis Overmind -->
+        <article class="work-item">
+          <div class="work-thumbnail" data-cursor="interactive">
+            <div class="work-thumbnail-container">
+              <img src="images/Aegis Overmind.jpg" alt="Aegis Overmind dashboard color" class="profile-img">
+              <img src="images/Aegis Overmind.jpg" alt="Aegis Overmind dashboard grayscale" class="profile-img grayscale-layer">
+            </div>
+          </div>
+          <div class="work-details">
+            <span class="work-meta">2026 · anomaly detection / operational orchestration</span>
+            <h3 class="work-name preserve-case">Aegis Overmind</h3>
+            <p class="work-description">a predictive crisis orchestration system for hospitality operations — forecasting and anomaly detection designed to run continuously across large-scale environments.</p>
+            <a href="https://github.com/Aaki18/Aegis-overmind" target="_blank" rel="noreferrer" class="group-btn" data-cursor="interactive" style="margin-top: 0.5rem; align-self: flex-start;">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">view on github</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Work 4: Tharani Sengol -->
+        <article class="work-item reverse">
+          <div class="work-thumbnail" data-cursor="interactive">
+            <div class="work-thumbnail-container">
+              <img src="images/tharani sengol.jpg" alt="Tharani Sengol monitoring color" class="profile-img">
+              <img src="images/tharani sengol.jpg" alt="Tharani Sengol monitoring grayscale" class="profile-img grayscale-layer">
+            </div>
+          </div>
+          <div class="work-details">
+            <span class="work-meta">2026 · computer vision / automated surveillance</span>
+            <h3 class="work-name preserve-case">Tharani Sengol</h3>
+            <p class="work-description">a large-scale environmental monitoring system for illegal mining detection, combining computer vision with automated surveillance across land data.</p>
+            <a href="https://github.com/Aaki18/Tharani-Sengol" target="_blank" rel="noreferrer" class="group-btn" data-cursor="interactive" style="margin-top: 0.5rem; align-self: flex-start;">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">view on github</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Work 5: VedaSense -->
+        <article class="work-item">
+          <div class="work-thumbnail" data-cursor="interactive">
+            <div class="work-thumbnail-container">
+              <img src="images/veda sense.jpg" alt="VedaSense mobile view color" class="profile-img">
+              <img src="images/veda sense.jpg" alt="VedaSense mobile view grayscale" class="profile-img grayscale-layer">
+            </div>
+          </div>
+          <div class="work-details">
+            <span class="work-meta">2025 · iot / pipeline / IEEE-track</span>
+            <h3 class="work-name preserve-case">VedaSense</h3>
+            <p class="work-description">a portable IoT-to-AI pipeline detecting adulteration in Ayurvedic herbs — ESP32 sensors streaming to an ML inference layer, built with a six-member team for Smart India Hackathon 2025 and being prepared for IEEE publication.</p>
+            <a href="https://github.com/Aaki18/veda-sense" target="_blank" rel="noreferrer" class="group-btn" data-cursor="interactive" style="margin-top: 0.5rem; align-self: flex-start;">
+              <span class="btn-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span class="btn-text-container">
+                <span class="btn-text">view on github</span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Toggle Button for Mini Projects -->
+      <div class="mini-projects-toggle-wrapper">
+        <button id="toggle-mini-projects" class="btn-tactile" data-cursor="interactive">view mini projects</button>
+      </div>
+
+      <!-- Collapsible Drawer Container -->
+      <div id="mini-projects-drawer" class="drawer-content">
+        <div class="mini-projects-inner">
+          <h3 class="work-name preserve-case">mini projects</h3>
+          <div class="mini-projects-grid">
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Truth Guard</div>
+              <p class="academic-desc">fake news detection system using Natural Language Processing techniques.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Facial Recognition System</div>
+              <p class="academic-desc">image classification system using Convolutional Neural Networks (CNN).</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">AI Personal Learning Tracker</div>
+              <p class="academic-desc">productivity analytics tool for personalized learning insights.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Stock & Gold Price Prediction</div>
+              <p class="academic-desc">forecasting market trends using machine learning-based forecasting models.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Breast Cancer Prediction</div>
+              <p class="academic-desc">classification models and clinical diagnostics using classification algorithms.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Car Price Prediction Model</div>
+              <p class="academic-desc">automated pricing analysis and evaluation using regression models.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">IPL Score Prediction</div>
+              <p class="academic-desc">predictive machine learning model computing dynamic cricket score ranges.</p>
+            </div>
+            <div class="academic-card">
+              <div class="academic-title preserve-case">Diabetes Prediction System</div>
+              <p class="academic-desc">medical dataset evaluation utilizing intelligent classifiers.</p>
+            </div>
+          </div>
+          
+          <!-- Common Repositories Button -->
+          <div class="mini-projects-toggle-wrapper">
+            <a href="https://github.com/Aaki18?tab=repositories" target="_blank" rel="noreferrer" class="btn-tactile" data-cursor="interactive">
+              view all repositories on github
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Academics & Recognition Section (Reverted & Formatted as Table in Card) -->
+  <section id="academics">
+    <div class="container">
+      <div class="section-title-area">
+        <span class="section-tag">research & recognition</span>
+        <h2 class="section-heading">papers & publications</h2>
+        <p class="section-sub">academic contributions, conference papers, and hackathon organization listings.</p>
+      </div>
+
+      <!-- Publications Table Card -->
+      <div class="academic-table-card" data-cursor="interactive">
+        <h3 class="work-name preserve-case" style="font-size: 1.25rem; margin-bottom: 1.5rem; border-bottom: 1px solid rgba(var(--paper), 0.08); padding-bottom: 0.75rem;">
+          publications
+        </h3>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th style="width: 15%;">year</th>
+                <th style="width: 25%;">venue</th>
+                <th style="width: 60%;">title & award</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2026</td>
+                <td class="preserve-case">ICA6NT 2026</td>
+                <td>
+                  <strong>AI-Powered Integrated Hospital Management System with Intelligent Health Assistant and Resource Optimization</strong>
+                  <br>
+                  <span class="award-label">best paper award</span>
+                </td>
+              </tr>
+              <tr>
+                <td>2026</td>
+                <td class="preserve-case">ICA6NT 2026</td>
+                <td>
+                  <strong>Advasell: An AI-Powered Dynamic Pricing System Using Linear Regression for E-Commerce Platforms</strong>
+                  <br>
+                  <span class="award-label">conference paper</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Activities & Hackathons Table Card -->
+      <div class="academic-table-card" data-cursor="interactive">
+        <h3 class="work-name preserve-case" style="font-size: 1.25rem; margin-bottom: 1.5rem; border-bottom: 1px solid rgba(var(--paper), 0.08); padding-bottom: 0.75rem;">
+          activities & leadership
+        </h3>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th style="width: 15%;">year</th>
+                <th style="width: 25%;">role</th>
+                <th style="width: 60%;">event & details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2025</td>
+                <td>lead organizer</td>
+                <td>
+                  <strong>SIH Entry Hackathon</strong>
+                  <p class="table-desc">coordinated innovation-focused technical activities and student participation for the college-level qualifiers.</p>
+                </td>
+              </tr>
+              <tr>
+                <td>2026</td>
+                <td>co-organizer</td>
+                <td>
+                  <strong>"HackWell" Departmental Hackathon</strong>
+                  <p class="table-desc">promoted collaborative AI problem-solving, structured machine learning workflows, and team building.</p>
+                </td>
+              </tr>
+              <tr>
+                <td>2025</td>
+                <td>representative</td>
+                <td>
+                  <strong>Smart India Hackathon Internal Rounds</strong>
+                  <p class="table-desc">represented the engineering college with AI-driven pipeline and IoT solutions.</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Technical Toolstack Section (Periodic Table of Skills) -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <div class="section-title-area">
+        <span class="section-tag">technical toolstack</span>
+        <h2 class="section-heading">what's in my toolstack</h2>
+        <p class="section-sub">the handy-dandy of engineering: name the tool, know the job, let it do the talking, and a few tools i forgot the name of.</p>
+      </div>
+
+      <!-- Toolstack Grid (Replicated Block Layout) -->
+      <div class="toolstack-container">
+        
+        <!-- Block 1: cloud & devops (3x2 grid) -->
+        <div class="toolstack-block" id="block-cloud">
+          <div class="block-grid grid-3x2">
+            
+            <div class="periodic-element cloud" data-name="amazon web services" data-desc="deploying computing instances, bucket storage, and pipelines.">
+              <span class="element-num">1</span>
+              <span class="element-symbol">Aw</span>
+              <span class="element-name">aws</span>
+            </div>
+            <div class="periodic-element cloud" data-name="google cloud platform" data-desc="cloud console storage integration and compute resources.">
+              <span class="element-num">2</span>
+              <span class="element-symbol">Gc</span>
+              <span class="element-name">gcp</span>
+            </div>
+            <div class="periodic-element cloud" data-name="docker" data-desc="containerizing and packaging model workflows for portability.">
+              <span class="element-num">3</span>
+              <span class="element-symbol">Dk</span>
+              <span class="element-name">docker</span>
+            </div>
+            <div class="periodic-element cloud" data-name="servicenow" data-desc="automating service workflows and enterprise orchestration.">
+              <span class="element-num">4</span>
+              <span class="element-symbol">Sn</span>
+              <span class="element-name">servicenow</span>
+            </div>
+            <div class="periodic-element cloud" data-name="git" data-desc="distributed code revision management.">
+              <span class="element-num">5</span>
+              <span class="element-symbol">Gt</span>
+              <span class="element-name">git</span>
+            </div>
+            <div class="periodic-element cloud" data-name="github" data-desc="collaborative code hosting and actions automation.">
+              <span class="element-num">6</span>
+              <span class="element-symbol">Gh</span>
+              <span class="element-name">github</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Block 2: languages (3x2 grid, 1 empty) -->
+        <div class="toolstack-block" id="block-language">
+          <div class="block-grid grid-3x2">
+            
+            <div class="periodic-element language" data-name="python" data-desc="advanced scripting, modeling, and workflow automation.">
+              <span class="element-num">7</span>
+              <span class="element-symbol">Py</span>
+              <span class="element-name">python</span>
+            </div>
+            <div class="periodic-element language" data-name="java" data-desc="object-oriented programming and application logic.">
+              <span class="element-num">8</span>
+              <span class="element-symbol">Jv</span>
+              <span class="element-name">java</span>
+            </div>
+            <div class="periodic-element language" data-name="c++" data-desc="high-performance systems execution and modeling.">
+              <span class="element-num">9</span>
+              <span class="element-symbol">Cp</span>
+              <span class="element-name">c++</span>
+            </div>
+            <div class="periodic-element language" data-name="structured query language" data-desc="writing database queries and table joins.">
+              <span class="element-num">10</span>
+              <span class="element-symbol">Sq</span>
+              <span class="element-name">sql</span>
+            </div>
+            <div class="periodic-element language" data-name="javascript" data-desc="building interactive scripting modules and ui event hooks.">
+              <span class="element-num">11</span>
+              <span class="element-symbol">Js</span>
+              <span class="element-name">javascript</span>
+            </div>
+            <!-- Empty element slot for visual alignment matching reference video -->
+            <div class="periodic-element empty-element"></div>
+
+          </div>
+        </div>
+
+        <!-- Block 3: web & backend (3x2 grid) -->
+        <div class="toolstack-block" id="block-web-backend">
+          <div class="block-grid grid-3x2">
+            
+            <div class="periodic-element web-backend" data-name="react.js" data-desc="building dynamic interactive web frontends.">
+              <span class="element-num">12</span>
+              <span class="element-symbol">Re</span>
+              <span class="element-name">react</span>
+            </div>
+            <div class="periodic-element web-backend" data-name="node.js" data-desc="server-side javascript code execution runtime.">
+              <span class="element-num">13</span>
+              <span class="element-symbol">Nd</span>
+              <span class="element-name">node</span>
+            </div>
+            <div class="periodic-element web-backend" data-name="express.js" data-desc="minimal backend routing API framework.">
+              <span class="element-num">14</span>
+              <span class="element-symbol">Ex</span>
+              <span class="element-name">express</span>
+            </div>
+            <div class="periodic-element web-backend" data-name="flask" data-desc="lightweight python service api framework.">
+              <span class="element-num">15</span>
+              <span class="element-symbol">Fl</span>
+              <span class="element-name">flask</span>
+            </div>
+            <div class="periodic-element web-backend" data-name="fastapi" data-desc="high-performance asynchronous service routing layer.">
+              <span class="element-num">16</span>
+              <span class="element-symbol">Fa</span>
+              <span class="element-name">fastapi</span>
+            </div>
+            <div class="periodic-element web-backend" data-name="linux systems" data-desc="administering processes and scheduling server cron jobs.">
+              <span class="element-num">17</span>
+              <span class="element-symbol">Lx</span>
+              <span class="element-name">linux</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Block 4: ai & databases (5x2 grid) -->
+        <div class="toolstack-block" id="block-ai-databases">
+          <div class="block-grid grid-5x2">
+            
+            <div class="periodic-element ai-ds" data-name="tensorflow" data-desc="deep learning model construction and training.">
+              <span class="element-num">18</span>
+              <span class="element-symbol">Tf</span>
+              <span class="element-name">tensorflow</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="pytorch" data-desc="gradient-based neural network model coding.">
+              <span class="element-num">19</span>
+              <span class="element-symbol">Pt</span>
+              <span class="element-name">pytorch</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="scikit-learn" data-desc="traditional predictive models and machine learning pipelines.">
+              <span class="element-num">20</span>
+              <span class="element-symbol">Sl</span>
+              <span class="element-name">sklearn</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="convolutional neural networks" data-desc="feature detection and computer vision architectures.">
+              <span class="element-num">21</span>
+              <span class="element-symbol">Cn</span>
+              <span class="element-name">cnn</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="natural language processing" data-desc="analyzing and parsing textual syntax.">
+              <span class="element-num">22</span>
+              <span class="element-symbol">Nl</span>
+              <span class="element-name">nlp</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="large language models" data-desc="utilizing cognitive foundation models and embedding queries.">
+              <span class="element-num">23</span>
+              <span class="element-symbol">Lm</span>
+              <span class="element-name">llm</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="langchain" data-desc="building cognitive chain orchestration and database search tools.">
+              <span class="element-num">24</span>
+              <span class="element-symbol">Lc</span>
+              <span class="element-name">langchain</span>
+            </div>
+            <div class="periodic-element ai-ds" data-name="hugging face" data-desc="loading pre-trained models and model weight pipelines.">
+              <span class="element-num">25</span>
+              <span class="element-symbol">Hf</span>
+              <span class="element-name">huggingface</span>
+            </div>
+            <div class="periodic-element databases" data-name="mongodb" data-desc="document store database handling json structures.">
+              <span class="element-num">26</span>
+              <span class="element-symbol">Mg</span>
+              <span class="element-name">mongodb</span>
+            </div>
+            <div class="periodic-element databases" data-name="postgresql" data-desc="object-relational SQL database engine.">
+              <span class="element-num">27</span>
+              <span class="element-symbol">Pg</span>
+              <span class="element-name">postgres</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill Categories Selector at the Bottom -->
+      <div class="skills-tabs">
+        <button class="skills-tab-btn active" data-filter="all" data-cursor="interactive">
+          <span class="tab-bullet"></span>all tools
+        </button>
+        <button class="skills-tab-btn" data-filter="cloud" data-cursor="interactive">
+          <span class="tab-bullet"></span>cloud & devops
+        </button>
+        <button class="skills-tab-btn" data-filter="language" data-cursor="interactive">
+          <span class="tab-bullet"></span>languages
+        </button>
+        <button class="skills-tab-btn" data-filter="web-backend" data-cursor="interactive">
+          <span class="tab-bullet"></span>web & backend
+        </button>
+        <button class="skills-tab-btn" data-filter="ai-databases" data-cursor="interactive">
+          <span class="tab-bullet"></span>ai & databases
+        </button>
+      </div>
+
+      <!-- Live Element Tooltip Box -->
+      <div id="element-tooltip" class="element-tooltip-box">
+        <div class="tooltip-header">
+          <span class="tooltip-num">00</span>
+          <strong class="tooltip-name">hover any element</strong>
+        </div>
+        <p class="tooltip-desc">details about the technical tool will appear here as you browse the periodic table grid.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact / Let's Talk Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Left Column: Info -->
+        <div class="contact-info-col">
+          <span class="section-tag">get in touch</span>
+          <h2 class="section-heading">let's talk</h2>
+          <p class="section-sub">
+            i read everything that lands here. say hi with a line about what you're making.
+          </p>
+        </div>
+
+        <!-- Right Column: Card & Form -->
+        <div class="contact-card">
+          <!-- Contact Form -->
+          <form class="contact-form" id="portfolio-contact-form">
+            
+            <!-- Row: Name and Email -->
+            <div class="contact-form-row">
+              <div class="form-field-group">
+                <label for="form-name" class="form-field-label">name</label>
+                <input type="text" id="form-name" name="name" class="contact-input" placeholder="your name" required data-cursor="interactive">
+              </div>
+              <div class="form-field-group">
+                <label for="form-email" class="form-field-label">email</label>
+                <input type="email" id="form-email" name="email" class="contact-input" placeholder="your email" required data-cursor="interactive">
+              </div>
+            </div>
+
+            <!-- Message Area -->
+            <div class="form-field-group">
+              <label for="form-message" class="form-field-label">message</label>
+              <textarea id="form-message" name="message" class="contact-textarea" placeholder="hello! i'd like to ask about..." rows="5" required data-cursor="interactive"></textarea>
+            </div>
+
+            <button type="submit" class="btn-send-message" data-cursor="interactive">
+              send message
+            </button>
+          </form>
+
+          <!-- Success Message Block -->
+          <div id="contact-success-msg" style="display: none; text-align: center; padding: 2.5rem 1.5rem;">
+            <div style="width: 48px; height: 48px; border-radius: 50%; background-color: rgb(var(--paper) / 0.08); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; color: rgb(var(--paper));">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 500; color: rgb(var(--paper)); margin-bottom: 0.75rem;">message sent!</h3>
+            <p style="font-size: 0.85rem; color: rgba(var(--paper), 0.55); line-height: 1.5; max-width: 18rem; margin: 0 auto;">
+              thank you. your message has been delivered. i will get back to you shortly.
+            </p>
+          </div>
+
+          <script>
+            document.getElementById('portfolio-contact-form').addEventListener('submit', function(e) {
+              e.preventDefault();
+              
+              const name = document.getElementById('form-name').value;
+              const email = document.getElementById('form-email').value;
+              const message = document.getElementById('form-message').value;
+              
+              const submitButton = document.querySelector('.btn-send-message');
+              const originalText = submitButton.textContent;
+              submitButton.textContent = 'sending...';
+              submitButton.disabled = true;
+              
+              fetch('https://formsubmit.co/ajax/aakashlingam2006@gmail.com', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                  name: name,
+                  email: email,
+                  message: message
+                })
+              })
+              .then(response => response.json())
+              .then(data => {
+                document.getElementById('portfolio-contact-form').style.display = 'none';
+                document.getElementById('contact-success-msg').style.display = 'block';
+              })
+              .catch(error => {
+                console.error('Error:', error);
+                submitButton.textContent = 'error! try again.';
+                submitButton.disabled = false;
+              });
+            });
+          </script>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-main-grid">
+        
+        <!-- Left Side: avatar, tagline, big email link -->
+        <div class="footer-left-col">
+          <img src="images/cursor%20on.png" alt="aakash avatar" style="width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid rgb(var(--paper) / 0.6); object-fit: cover; margin-bottom: 1.25rem;">
+          <p style="font-size: 0.9rem; color: rgba(var(--paper), 0.55); line-height: 1.6; max-width: 24rem; margin-bottom: 1.5rem;">
+            an AI developer, part cloud architect: builds the model, orchestrates the pipeline, and deploys the infrastructure until it scales.
+          </p>
+          <a href="mailto:aakashlingam2006@gmail.com" class="footer-email-link" data-cursor="interactive">
+            aakashlingam2006@gmail.com
+          </a>
+        </div>
+
+        <!-- Right Side: social icons -->
+        <div class="footer-right-col">
+          <span style="font-size: 0.75rem; color: rgba(var(--paper), 0.45); letter-spacing: 0.05em; text-transform: lowercase; display: block; margin-bottom: 0.75rem;">
+            spot me on
+          </span>
+          <div class="footer-social-row">
+            <!-- GitHub -->
+            <a href="https://github.com/Aaki18" target="_blank" class="footer-social-btn" aria-label="github" data-cursor="interactive">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/aakash-lingam-m-9aba4b2a3" target="_blank" class="footer-social-btn" aria-label="linkedin" data-cursor="interactive">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div class="footer-copyright">
+          &copy; 2026 aakash lingam. all rights reserved, lightly.
+        </div>
+        <div class="footer-credit">
+          designed and developed by aakash
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#" data-cursor="interactive">privacy</a>
+          <a href="#" data-cursor="interactive">terms</a>
+          
+          <!-- Mute SFX Widget -->
+          <div class="sfx-controller">
+            <button id="mute-toggle" class="mute-btn" aria-pressed="false" aria-label="mute sound effects" data-cursor="interactive">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Gorix-style Threshold Filter -->
+  <svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0">
+    <filter id="gorix-threshold" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0"></feColorMatrix>
+      <feComponentTransfer>
+        <feFuncR type="discrete" tableValues="0 0 0 0 0 0 1 1 1 1"></feFuncR>
+        <feFuncG type="discrete" tableValues="0 0 0 0 0 0 1 1 1 1"></feFuncG>
+        <feFuncB type="discrete" tableValues="0 0 0 0 0 0 1 1 1 1"></feFuncB>
+      </feComponentTransfer>
+      <feGaussianBlur stdDeviation="0.6"></feGaussianBlur>
+    </filter>
+  </svg>
+
+</body>
+</html>
