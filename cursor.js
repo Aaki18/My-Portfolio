@@ -9,9 +9,10 @@ class SmartCursor {
     this.el = null;
     this.mouse = { x: -100, y: -100 };
     this.pos = { x: -100, y: -100 };
-    this.speed = 0.38; // Restored interpolation speed to its original value for snappier tracking.
+    this.speed = 0.72; // Increased cursor speed for extremely snappy, instant-feeling tracking
     this.active = false;
     this.hoveringInteractive = false;
+    this.hoveredElement = null;
   }
 
   init() {
@@ -44,8 +45,11 @@ class SmartCursor {
 
     // Event listeners
     window.addEventListener("mousemove", (e) => this.onMouseMove(e));
-    document.addEventListener("mouseenter", () => this.show());
     document.addEventListener("mouseleave", () => this.hide());
+    window.addEventListener("blur", () => this.hide());
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) this.hide();
+    });
 
     // Bind interactive elements
     this.bindInteractiveElements();
@@ -76,16 +80,26 @@ class SmartCursor {
   }
 
   hide() {
-    if (this.el) this.el.style.opacity = "0";
+    if (this.el) {
+      this.el.style.opacity = "0";
+      // Reset hover styles to default
+      this.el.style.width = "14px";
+      this.el.style.height = "14px";
+      this.el.style.backgroundColor = "rgba(255, 255, 255, 0.32)";
+    }
+    this.hoveringInteractive = false;
+    this.hoveredElement = null;
     this.active = false; // Reset active state so it snaps on re-entry
   }
 
   bindInteractiveElements() {
     // Use event delegation to catch hover ticks and cursor size changes
     document.addEventListener("mouseover", (e) => {
+      if (!e.target || typeof e.target.closest !== "function") return;
       const target = e.target.closest('[data-cursor="interactive"], a, button, select, input[type="submit"], input[type="button"]');
       if (target) {
-        if (!this.hoveringInteractive) {
+        if (this.hoveredElement !== target) {
+          this.hoveredElement = target;
           this.hoveringInteractive = true;
           this.el.style.width = "40px";
           this.el.style.height = "40px";
@@ -101,21 +115,32 @@ class SmartCursor {
     });
 
     document.addEventListener("mouseout", (e) => {
+      if (!e.target || typeof e.target.closest !== "function") return;
       const target = e.target.closest('[data-cursor="interactive"], a, button, select, input[type="submit"], input[type="button"]');
       if (target) {
         // Check if we are moving to another interactive element
-        const relatedTarget = e.relatedTarget ? e.relatedTarget.closest('[data-cursor="interactive"], a, button, select, input[type="submit"], input[type="button"]') : null;
+        const relatedTarget = (e.relatedTarget && typeof e.relatedTarget.closest === "function")
+          ? e.relatedTarget.closest('[data-cursor="interactive"], a, button, select, input[type="submit"], input[type="button"]')
+          : null;
         if (!relatedTarget) {
+          this.hoveredElement = null;
           this.hoveringInteractive = false;
           this.el.style.width = "14px";
           this.el.style.height = "14px";
           this.el.style.backgroundColor = "rgba(255, 255, 255, 0.32)";
+        } else if (relatedTarget !== this.hoveredElement) {
+          // Moving to a different interactive element: update reference and play sound
+          this.hoveredElement = relatedTarget;
+          if (window.sfx) {
+            window.sfx.play("hover");
+          }
         }
       }
     });
 
     // Click sounds on delegation
     document.addEventListener("click", (e) => {
+      if (!e.target || typeof e.target.closest !== "function") return;
       const target = e.target.closest('a, button, select, input[type="submit"], input[type="button"], [data-cursor="interactive"]');
       if (target && window.sfx) {
         window.sfx.play("click");
@@ -125,11 +150,15 @@ class SmartCursor {
 
   tick() {
     if (this.active && this.el) {
-      // Lerp (linear interpolation) formula for smooth trailing effect
-      this.pos.x += (this.mouse.x - this.pos.x) * this.speed;
-      this.pos.y += (this.mouse.y - this.pos.y) * this.speed;
+      const dx = this.mouse.x - this.pos.x;
+      const dy = this.mouse.y - this.pos.y;
       
-      this.el.style.transform = `translate3d(${this.pos.x}px, ${this.pos.y}px, 0) translate(-50%, -50%)`;
+      // Optimization: Only update DOM transform if position changes by > 0.05px
+      if (Math.abs(dx) > 0.05 || Math.abs(dy) > 0.05) {
+        this.pos.x += dx * this.speed;
+        this.pos.y += dy * this.speed;
+        this.el.style.transform = `translate3d(${this.pos.x}px, ${this.pos.y}px, 0) translate(-50%, -50%)`;
+      }
     }
     requestAnimationFrame(this.tick);
   }
@@ -138,7 +167,12 @@ class SmartCursor {
 // Global Cursor Instance
 const cursor = new SmartCursor();
 document.addEventListener("DOMContentLoaded", () => {
-  // Add smart-cursor class to html to hide default mouse pointer
-  document.documentElement.classList.add("smart-cursor");
-  cursor.init();
+  // Support touch-capable laptops/desktops with hover support, but disable on pure touch mobile devices.
+  const hasHover = window.matchMedia("(any-hover: hover)").matches;
+  
+  if (hasHover) {
+    // Add smart-cursor class to html to hide default mouse pointer
+    document.documentElement.classList.add("smart-cursor");
+    cursor.init();
+  }
 });

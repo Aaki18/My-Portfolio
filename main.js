@@ -107,25 +107,27 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!window.sfx) return;
     const isMuted = window.sfx.muted;
     if (isMuted) {
-      sfxStatus.textContent = "sfx muted";
-      sfxProgress.style.width = "0%";
-      muteBtn.setAttribute("aria-pressed", "true");
+      if (sfxStatus) sfxStatus.textContent = "sfx muted";
+      if (sfxProgress) sfxProgress.style.width = "0%";
+      if (muteBtn) muteBtn.setAttribute("aria-pressed", "true");
     } else {
-      sfxStatus.textContent = "sfx active";
-      sfxProgress.style.width = "100%";
-      muteBtn.setAttribute("aria-pressed", "false");
+      if (sfxStatus) sfxStatus.textContent = "sfx active";
+      if (sfxProgress) sfxProgress.style.width = "100%";
+      if (muteBtn) muteBtn.setAttribute("aria-pressed", "false");
     }
   };
 
-  muteBtn.addEventListener("click", () => {
-    if (window.sfx) {
-      const newMuted = window.sfx.toggleMute();
-      updateSfxWidget();
-      if (!newMuted) {
-        window.sfx.play("click");
+  if (muteBtn) {
+    muteBtn.addEventListener("click", () => {
+      if (window.sfx) {
+        const newMuted = window.sfx.toggleMute();
+        updateSfxWidget();
+        if (!newMuted) {
+          window.sfx.play("click");
+        }
       }
-    }
-  });
+    });
+  }
 
   // Init widgets
   updateSfxWidget();

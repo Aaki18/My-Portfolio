@@ -190,6 +190,7 @@ class SoundEngine {
 
 // Global Sound Instance
 const sfx = new SoundEngine();
+window.sfx = sfx;
 
 // Auto load mute state from storage
 if (localStorage.getItem("sfx-muted") === "true") {
